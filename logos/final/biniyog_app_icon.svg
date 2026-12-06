@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024"><rect width="1024" height="1024" rx="224" fill="#0A1F44"/><g transform="translate(512 512) scale(.74) translate(-512 -512)"><defs>
+<linearGradient id="ar" gradientUnits="userSpaceOnUse" x1="0" y1="905" x2="0" y2="200"><stop offset="0" stop-color="#60A5FA"/><stop offset="1" stop-color="#BAE6FD"/></linearGradient>
+<linearGradient id="al" gradientUnits="userSpaceOnUse" x1="415" y1="620" x2="705" y2="330"><stop offset="0" stop-color="#22C55E"/><stop offset="1" stop-color="#BEF264"/></linearGradient>
+<mask id="am"><rect width="1024" height="1024" fill="#fff"/><path d="M482 553 L622 413 M540 405 L630 405 L630 495" stroke="#000" stroke-width="36" stroke-linecap="round" stroke-linejoin="round" fill="none"/></mask></defs>
+<path d="M500 901.8 A390 390 0 0 1 261.3 213.2" stroke="url(#ar)" stroke-width="66" stroke-linecap="round" fill="none"/>
+<path d="M524 901.8 A390 390 0 0 0 762.7 213.2" stroke="url(#ar)" stroke-width="66" stroke-linecap="round" fill="none"/>
+<path d="M415 620 A290 290 0 0 1 705 330 A290 290 0 0 1 415 620Z" fill="url(#al)" mask="url(#am)"/>
+<circle cx="365" cy="672" r="46" fill="#E9C77E"/></g></svg>
